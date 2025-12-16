@@ -95,7 +95,9 @@ You can add external links to the navigation bar by updating `src/components/Nav
 
 ### Customization
 
-The application is mostly using [TailwindCSS](https://tailwindcss.com) to style each component individually. Additionally, some global styling (font, root element styling, text formatting) is provided in `src/global.css`. Feel free to customize in your preferred way. 
+The application is mostly using [TailwindCSS](https://tailwindcss.com) to style each component individually. A few global [theme variables](https://tailwindcss.com/docs/theme) are included in `src/theme.css` to make updating colors and typefaces easier. 
+
+Additionally, some global styling is provided in `src/global.css`. Feel free to customize in your preferred way. 
 
 > Note that you can also use HTML and tailwind classes within your case `.md` files, if you need to style something specific!
 

@@ -10,6 +10,7 @@ const { frontmatter } = Astro.props
 ---
 
 <!DOCTYPE html>
+<html lang={ siteInfo.lang }>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,3 +23,4 @@ const { frontmatter } = Astro.props
 <Nav title={ siteInfo.title } />
 <slot />
 <Footer copyright={ siteInfo.copyright } />
+</html>

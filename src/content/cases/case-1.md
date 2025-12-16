@@ -22,7 +22,7 @@ You can also do lists!
 
 However, if something doesn't seem to work quite right, don't fret! The spec includes support for HTML, and, with that, you may also use all the Tailwind styles you want (since it's included in package.json).
 
-<p class="text-red-600">Like this!</p>
+<p class="text-red-600!">Like this!</p>
 
 <div class="p-4 bg-sky-600 rounded-[25px] shadow-inner text-center">
 ... or like this!

@@ -1,6 +1,7 @@
 ---
 title: 'Case 1'
 coverImage: '/cases/case-1/case-1.jpg'
+blurb: 'How to quickly set up your case studies with the template!'
 ---
 
 ## Case 1

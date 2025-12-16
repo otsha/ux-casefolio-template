@@ -21,15 +21,7 @@ I guess you could also use it as a blog with some tweaks! 😅
 npm install
 ```
 
-4. Create a new file named `.env` and add environment variables for the site's title and copyright information
-
-```env
-SITE_TITLE=My Cool Portfolio
-COPYRIGHT_NAME=My Name
-COPYRIGHT_YEAR=2025
-```
-
-5. Run the application in development mode
+4. Run the application in development mode
 
 ```bash
 npm run dev
@@ -37,21 +29,19 @@ npm run dev
 
 ## Editing Portfolio Contents
 
-### Title & Footer
+### General Information
 
-You can edit the site title, as well as the copyright information by updating the `.env` file.
+You can edit the site's title, copyright information and search engine description in the frontmatter of the `src/content/about.md` file. Here's where you'll also be able to update the "About" section that's actually displayed to the user.
 
 ### Custom Favicon, Hero and Profile Images
 
 Place these in the `public/` directory at the root of the repository.
 
-- The `icon` should be a `png` file, and it's recommended to keep small in size. If you'd like to use another image type / filename, you can edit the site's `<head>` in `src/layouts/DefaultLayout.astro`.
-- The `hero` image should be a `jpg` file. It is displayed on the index page and takes up the entire screen by default. You can change the file path in `src/components/Hero.astro` if you'd like to use, say, `webp` (which I would generally recommend due to smaller file size).
-- The `profile` image should be a `jpg` file as well. It is displayed on the index page in the "About" section. You can change the file path in `src/content/about.md`.
+- The `icon` should be a `png` file, and it's recommended to keep small in size.
+- The `hero` image should be a `jpg` file. It is displayed on the index page and takes up the entire screen by default. You can change the file path in `src/components/Hero.astro` if you'd like to use, say, `webp` (which I would generally recommend due to smaller file size). If you don't want to include a Hero, feel free to remove or comment out the component in `src/index.astro`.
+- The `profile` image should be a `jpg` file as well. It is displayed on the index page in the "About" section.
 
-### About Section
-
-The about section contents can be edited in `src/content/about.md`. Here's where you are also able to change the path of your profile photo, if you'd like.
+> If you'd like to change the file name(s), path(s) or format(s) for the `icon` and `profile` images, you can do so in the frontmatter of tha about file (`src/content/about.md`).
 
 ### Editing Cases
 
@@ -59,7 +49,7 @@ The cases are an [Astro content collection](https://docs.astro.build/en/guides/c
 
 Editing the case files is simple. You can use Markdown to format your cases. Each `.md` file in the `src/content/cases` directory corresponds to a case. All cases in the directory are automatically displayed on the index page under the "Cases" section (using `src/components/CaseSection.astro`).
 
-The frontmatter of each case should have a title and a path to a cover image that will be displayed in the case section on the index page and as a hero image on the case page. The cover image should be placed in the `public/` directory at the root of the repository, but further directory structure is up to you.
+The frontmatter of each case should have a title, a blurb (a short-ish description of the case for SEO) and a path to a cover image that will be displayed in the case section on the index page and as a hero image on the case page. The cover image should be placed in the `public/` directory at the root of the repository, but further directory structure is up to you.
 
 e.g.
 ```md

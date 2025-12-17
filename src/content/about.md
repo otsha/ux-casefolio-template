@@ -1,8 +1,11 @@
 ---
-profilePhoto: 'profile.jpg'
+profilePhoto: '/profile.jpg'
+icon: '/icon.png'
+title: 'UX Casefolio Demo'
+blurb: 'Template demo'
+copyright: '2025 You'
+lang: 'en'
 ---
-
-## About
 
 Hi!
 

@@ -49,7 +49,7 @@ The cases are an [Astro content collection](https://docs.astro.build/en/guides/c
 
 Editing the case files is simple. You can use Markdown to format your cases. Each `.md` file in the `src/content/cases` directory corresponds to a case. All cases in the directory are automatically displayed on the index page under the "Cases" section (using `src/components/CaseSection.astro`).
 
-The frontmatter of each case should have a title, a blurb (a short-ish description of the case for SEO) and a path to a cover image that will be displayed in the case section on the index page and as a hero image on the case page. The cover image should be placed in the `public/` directory at the root of the repository, but further directory structure is up to you.
+The frontmatter of each case should have a title, a blurb (a short-ish description of the case for SEO), an order number (lowest number is listed first) and a path to a cover image that will be displayed in the case section on the index page and as a hero image on the case page. The cover image should be placed in the `public/` directory at the root of the repository, but further directory structure is up to you.
 
 e.g.
 ```md

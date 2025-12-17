@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-* {
+body :not(svg):not(path) {
     font-family: var(--font-copy);
     color: var(--color-copy);
 }
@@ -47,7 +47,7 @@ a {
     text-decoration: none;
     transition: 'color';
     transition-duration: 150ms;
-    color: var(--color-highlight);
+    color: var(--color-highlight) !important;
 }
 
 a:hover {

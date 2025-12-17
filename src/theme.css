@@ -1,9 +1,13 @@
+/* Custom fonts MUST be imported first */
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 @import "tailwindcss";
 
 @theme {
-    --font-title: Arial; /* By default only used for the site title in the navigation bar i.e. "My Cool Portfolio" */
-    --font-heading: Arial; /* Used for heading levels 1-3 (H1, H2, H3) */
-    --font-copy: Georgia; /* Used for all other text */
+    --font-title: "Limelight"; /* By default only used for the site title in the navigation bar i.e. "My Cool Portfolio" */
+    --font-heading: "Inter"; /* Used for heading levels 1-3 (H1, H2, H3) */
+    --font-copy: "Inter"; /* Used for all other text */
 
     --color-copy: #efefef; /* The default text color */
     --color-highlight: #1f76ff; /* Highlight color, used by default for links (a) */
